@@ -1,0 +1,7 @@
+Output of: python check_height_constant.py (run of 29 December 2026)
+
+At 3: 3 of 243 integral residue pairs
+10000 55857753 0.351881794
+100000 5586094496 0.351901902
+1000000 558612611696 0.351903894
+Limiting coefficient, and 121/120 times it: 0.351904115164198 0.354836649457233

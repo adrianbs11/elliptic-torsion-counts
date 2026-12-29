@@ -1,0 +1,18 @@
+Output of: python verify_sieve.py (run of 29 December 2026)
+
+2 discriminant saving 1/24 conductor saving at least 1/1600
+3 discriminant saving 1/48 conductor saving at least 1/1200
+4 discriminant saving 1/48 conductor saving at least 1/1000
+2x2 discriminant saving 1/21 conductor saving at least 1/1200
+5 discriminant saving 1/42 conductor saving at least 1/800
+6 discriminant saving 1/48 conductor saving at least 1/800
+7 discriminant saving 1/84 conductor saving at least 1/600
+8 discriminant saving 1/84 conductor saving at least 1/600
+9 discriminant saving 1/126 conductor saving at least 3/1600
+10 discriminant saving 1/126 conductor saving at least 3/1600
+12 discriminant saving 1/168 conductor saving at least 19/10000
+2x4 discriminant saving 1/42 conductor saving at least 1/800
+2x6 discriminant saving 1/84 conductor saving at least 1/600
+2x8 discriminant saving 1/168 conductor saving at least 19/10000
+6373 individual divisor coefficients checked
+140 simultaneous valuation branches checked

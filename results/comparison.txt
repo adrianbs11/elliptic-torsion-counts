@@ -1,0 +1,6 @@
+Output of: python comparison.py (run of 29 December 2026)
+
+Integral bounds 1.53015652305608 1.5302587757976782
+Height ratio bounds 1.0043718308117155 1.004439069247282
+Conductor ratio upper bound 0.941360758095563
+Height ratio estimate 1.0044054230834

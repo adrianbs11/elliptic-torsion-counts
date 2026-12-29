@@ -1,0 +1,27 @@
+Output of: python convergence.py (run of 29 December 2026)
+
+Height (remark on the two height constants).
+  Constants: I/(4 zeta(4)) = 0.3534543,  pi/(3 sqrt3 4^(1/3) zeta(4)) = 0.3519041,  121/120 times the latter = 0.3548366
+  X=1e24: containing C3: 35347969 (0.3534797 X^(1/3));  containing C2xC2: 35187549 (0.3518755 X^(1/3));  ratio 1.004559
+  X=1e36: containing C3: 353454046786 (0.3534540 X^(1/3));  containing C2xC2: 351903836873 (0.3519038 X^(1/3));  ratio 1.004405
+  X=1e48: containing C3: 3534544011545823 (0.3534544 X^(1/3));  containing C2xC2: 3519041123786749 (0.3519041 X^(1/3));  ratio 1.004405
+Discriminant, C3, by sign (main term X^(1/3) (A log X + B) with A = 1/(4 zeta(4)) = 0.23098460, B+ = -0.57328490, B- = 0.68359426):
+  X=1e12: Delta>0: 58080 (main term 58091);  Delta<0: 70658 (main term 70659)
+  X=1e15: Delta>0: 740421 (main term 740464);  Delta<0: 866127 (main term 866152)
+  X=1e18: Delta>0: 9000335 (main term 9000226);  Delta<0: 10257094 (main term 10257105)
+  X=1e21: Delta>0: 105956060 (main term 105958108);  Delta<0: 118526894 (main term 118526899)
+Discriminant, C2 x C2 (main term 1.70038299 X^(1/3)):
+  X=1e9: 1345 curves (main term 1700)
+  X=1e12: 15005 curves (main term 17004)
+  X=1e15: 158783 curves (main term 170038)
+  X=1e18: 1637155 curves (main term 1700383)
+Discriminant, C5 (main terms 1.27863676 and 2.21466382 times X^(1/6)):
+  X=1e12: Delta>0: 51 (main term 128);  Delta<0: 150 (main term 221)
+  X=1e18: Delta>0: 738 (main term 1279);  Delta<0: 1667 (main term 2215)
+  X=1e24: Delta>0: 8887 (main term 12786);  Delta<0: 18282 (main term 22147)
+Numerical illustration in the introduction (both signs together):
+  X=1e12: C3: 128738, main term 128750, error -0.0092%;  C2xC2: 15005, main term 17004, error -11.8%;  ratio of the counts 8.58
+  X=1e15: C3: 1606548, main term 1606616, error -0.0042%;  C2xC2: 158783, main term 170038, error -6.6%;  ratio of the counts 10.12
+  X=1e18: C3: 19257429, main term 19257331, error +0.0005%;  C2xC2: 1637155, main term 1700383, error -3.7%;  ratio of the counts 11.76
+Conductor main terms at X = 5e5: C3: 96774;  C2xC2: 598695;  C2: 5637445;  all curves: 5109918
+  crossover C_{C2} X^(3/4) = c_N X^(5/6) at X = 1.63e+06
